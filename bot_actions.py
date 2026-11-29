@@ -13,14 +13,10 @@ VIDEOS = [
         "arquivo": "video 1.mp4",
         "mensagem": "🔥 NÃO PERCA ESSA OPORTUNIDADE DE ENTRAR NO MAIOR GRUPO DE NOVINHAS VAZADAS!
 
-
-
-
 🚀 Conteúdos exclusivos.
 ⭐️ Acesso a videos selecionados.
 🔞 Mais de 2000 mídias 
 🔐 Liberação após a confirmação do pagamento.
-
 
 @obskurosnovinhas_bot"
     },
