@@ -11,15 +11,15 @@ CANAL = "@reidoslinks7"
 VIDEOS = [
     {
         "arquivo": "video1.mp4",
-        "mensagem": "🔥 NÃO PERCA ESSA OPORTUNIDADE DE ENTRAR NO MAIOR GRUPO DE NOVINHAS VAZADAS!🚀\nConteúdos exclusivos.\n⭐️ Acesso a videos selecionados.\n🔞 Mais de 2000 mídias \n🔐 Liberação após a confirmação do pagamento.\n@obskurosnovinhas_bot"
+        "mensagem": "🔥 NÃO PERCA ESSA OPORTUNIDADE DE ENTRAR NO MAIOR GRUPO DE NOVINHAS VAZADAS!🚀Conteúdos exclusivos.\n\n⭐️ Acesso a videos selecionados.\n🔞 Mais de 2000 mídias \n🔐 Liberação após a confirmação do pagamento.\n\n@obskurosnovinhas_bot"
     },
     {
         "arquivo": "video2.mp4",
-        "mensagem": "🔥 VIP OMEGLE\n💎 Acesso a conteúdos exclusivos\n⚡️ Pagamento rápido e automático\n🔐 Acesso liberado após a confirmação\n📲 Atendimento 24 horas\n@reidoomeglevip_bot"
+        "mensagem": "🔥 VIP OMEGLE\n\n💎 Acesso a conteúdos exclusivos\n⚡️ Pagamento rápido e automático\n🔐 Acesso liberado após a confirmação\n📲 Atendimento 24 horas\n\n@reidoomeglevip_bot"
     },
     {
         "arquivo": "video3.mp4",
-        "mensagem": "🔞MEGA PACK BAIXA RENDA \n🔱CONTEUDOS DE BAIXA RENDA JAMAIS VISTO NA NET\n🎁CAIU NA NET\n🎁 DANÇANDO FUNK🎁VAZADOS RAROS\n@putipobresvazadas_bot"
+        "mensagem": "🔞MEGA PACK BAIXA RENDA \n\n🔱CONTEUDOS DE BAIXA RENDA JAMAIS VISTO NA NET\n🎁CAIU NA NET\n🎁 DANÇANDO FUNK🎁VAZADOS RAROS\n\n@putipobresvazadas_bot"
     }
 ]
 
