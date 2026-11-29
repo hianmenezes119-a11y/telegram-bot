@@ -10,7 +10,7 @@ CANAL = "@reidoslinks7"
 # EDITE SUAS MENSAGENS AQUI
 VIDEOS = [
     {
-        "arquivo": "video 1.mp4",
+        "arquivo": "video1.mp4",
         "mensagem": "🔥 NÃO PERCA ESSA OPORTUNIDADE DE ENTRAR NO MAIOR GRUPO DE NOVINHAS VAZADAS!🚀\nConteúdos exclusivos.\n⭐️ Acesso a videos selecionados.\n🔞 Mais de 2000 mídias \n🔐 Liberação após a confirmação do pagamento.\n@obskurosnovinhas_bot"
     },
     {
